@@ -1,0 +1,18 @@
+Place training and eval JSONL files here before running any scripts.
+
+Required files:
+  train.jsonl    — training data (question/answer pairs)
+  eval.jsonl     — evaluation data
+
+Expected schema (one JSON object per line):
+  { "question": "<ansible instruction>", "answer": "<yaml playbook>" }
+
+Current Paperspace source paths:
+  /home/paperspace/distributedDist/finetuneslm/finetuneslm/Srinivas_combined_train_slm.jsonl
+  /home/paperspace/distributedDist/finetuneslm/finetuneslm/consolidated_data/eval_data/eval_slm.jsonl
+
+Copy or symlink:
+  cp <paperspace_train_path> data/input/train.jsonl
+  cp <paperspace_eval_path>  data/input/eval.jsonl
+
+See documentation/data_schema.md for full details including DPO→distillation key conversion.

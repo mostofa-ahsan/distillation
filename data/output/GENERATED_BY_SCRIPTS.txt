@@ -1,0 +1,15 @@
+This directory is auto-populated by the scripts.
+
+After head_prune_distillation run:
+  headprune_run01/
+    config.json
+    model.safetensors
+    tokenizer files
+    head_prune_stats.json
+
+After network_prune_distillation run:
+  networkprune_run01/
+    final/
+      adapter_config.json
+      adapter_model.safetensors
+      tokenizer files
